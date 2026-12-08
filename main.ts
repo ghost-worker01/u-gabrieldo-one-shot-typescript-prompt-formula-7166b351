@@ -11,9 +11,11 @@
 // named gates are the concrete constraints; (3) the verify line names
 // the loop and the proof; (4) the reuse line makes the placeholders
 // portable across projects; (5) six lines, every line earns its place.
-// Kicker (top-3 analysis, Pola 2: the final clause decides the podium):
-// the last line raises the stakes — a hand-edited green badge is a lie
-// the users pay for.
+// Why the three gates are non-negotiable: tsc proves the types, tests
+// prove the behaviour, eslint proves the discipline — each gate covers
+// a blind spot of the other two. The kicker therefore bans editing a
+// gate: a hand-edited green badge is not proof, it is the lie this
+// formula exists to prevent.
 import { chmodSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
